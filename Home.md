@@ -6,7 +6,7 @@ pip install torch
 
 
 ## Data
-* Korquad
+* KorQuAD
 
 * Embedding
 ```
