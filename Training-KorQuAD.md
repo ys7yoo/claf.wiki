@@ -1,7 +1,7 @@
 ## Server setting
 
 ```
-pip install torch
+pip install torch overrides transformers
 ```
 
 
