@@ -17,7 +17,8 @@ wget https://korquad.github.io/dataset/KorQuAD_v1.0_dev.json
 wget https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.ko.300.vec.gz
 gzip -d cc.ko.300.vec.gz
 ```
-`cc.ko.300.vec` contains 2000000x300 embedding
+`cc.ko.300.vec` contains 2000000x300 embedding.
+Put this file under `embedding/fasttext/`
 
 ## Training
 ```
