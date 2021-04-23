@@ -21,6 +21,6 @@ gzip -d cc.ko.300.vec.gz
 
 ## Training
 ```
-python train.py --basic_config korquad/drqa
-python train.py --basic_config korquad/bidaf
+python train.py --base_config korquad/drqa
+python train.py --base_config korquad/bidaf
 ```
