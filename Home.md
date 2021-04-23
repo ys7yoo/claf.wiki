@@ -6,9 +6,13 @@ pip install torch
 
 
 ## Data
-* KorQuAD
+* KorQuAD 1.0
+```
+wget https://korquad.github.io/dataset/KorQuAD_v1.0_train.json
+wget https://korquad.github.io/dataset/KorQuAD_v1.0_dev.json
+```
 
-* Embedding
+## Embedding
 ```
 wget https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.ko.300.vec.gz
 ```
