@@ -11,6 +11,8 @@ pip install torch overrides transformers msgpack pycm seqeval records babel h5py
 wget https://korquad.github.io/dataset/KorQuAD_v1.0_train.json
 wget https://korquad.github.io/dataset/KorQuAD_v1.0_dev.json
 ```
+Put these two json files under `dataset/KorQuAD`
+ 
 
 ## Embedding
 ```
