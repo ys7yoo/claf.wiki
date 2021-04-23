@@ -1,7 +1,7 @@
 ## Server setting
 
 ```
-pip install torch overrides transformers msgpack pycm seqeval records babel
+pip install torch overrides transformers msgpack pycm seqeval records babel h5py
 ```
 
 
