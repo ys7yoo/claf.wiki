@@ -15,4 +15,5 @@ wget https://korquad.github.io/dataset/KorQuAD_v1.0_dev.json
 ## Embedding
 ```
 wget https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.ko.300.vec.gz
+gzip -d cc.ko.300.vec.gz
 ```
