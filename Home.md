@@ -24,6 +24,8 @@ Put this file under `embedding/fasttext/`
 
 ## Training
 ```
-python train.py --base_config korquad/drqa
+python train.py --base_config korquad/docqa
 python train.py --base_config korquad/bidaf
+python train.py --base_config korquad/bert_base_multilingual_uncased
+python train.py --base_config korquad/bert_base_multilingual_cased
 ```
